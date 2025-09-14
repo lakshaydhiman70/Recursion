@@ -1,0 +1,44 @@
+Path to learn recursion:
+Print from 1 to n using backtracking.
+Print from n to 1 .
+
+Multiple calls recursion:
+(a) Fibonacci
+
+Problems on Subsequences:
+Pick and not pick technique
+Print all the Subsequences;
+(a) Parameterised recursion:
+    Print all the Subsequences having sum k;
+(b) Functional recursion:
+    Print all the Subsequences having sum k;
+
+Given a string, your task is to generate all different strings
+that can be created using its characters.
+problem link:https://cses.fi/problemset/task/1622/
+
+Merge sort
+
+Quick sort
+
+Combination sum
+Combination Sum 2
+
+Subset Sum
+Subset Sum 2
+
+Print all Permutations of a string;
+Print all the Permutations of a string without using extra space.
+
+N-Queens
+Sudoku solver
+
+m-Coloring problem
+
+Pallindrome Partitioning
+
+Rat in a maze 
+
+Kth Permutation Subsequence
+
+Count inversions in an array.
